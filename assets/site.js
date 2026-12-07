@@ -3,10 +3,11 @@
   var copy = {
     ru: {
       contact: "По этим работам отвечает Алана",
-      wa: "Написать в WhatsApp",
+      lede: "Пять пар из стали. Цена и наличие у Аланы.",
+      wa: "Написать",
       ask: "Спросить",
-      askPiece: "Спросить об этом",
-      footer: "Нажмите на фото, чтобы открыть крупно. Цена и наличие — в переписке с Аланой.",
+      askPiece: "Об этой паре",
+      footer: "Нажмите на фото, чтобы открыть крупно.",
       local: "Язык и фильтр остаются только в этом браузере.",
       skip: "К работам",
       empty: "В этой группе пока нет работ.",
@@ -34,10 +35,11 @@
     },
     en: {
       contact: "Alana answers about these pieces",
-      wa: "Message on WhatsApp",
+      lede: "Five pairs in steel. Price and availability from Alana.",
+      wa: "Write",
       ask: "Ask",
-      askPiece: "Ask about this",
-      footer: "Tap a photo to open it large. Price and availability are in a message to Alana.",
+      askPiece: "This pair",
+      footer: "Tap a photo to open it large.",
       local: "Language and filter stay in this browser only.",
       skip: "Skip to the pieces",
       empty: "Nothing in this group yet.",
@@ -135,7 +137,8 @@
       if (tally[type] !== undefined) tally[type] += 1;
     });
     Array.prototype.forEach.call(document.querySelectorAll("[data-n]"), function (node) {
-      node.textContent = String(tally[node.getAttribute("data-n")] || 0);
+      var n = tally[node.getAttribute("data-n")] || 0;
+      node.textContent = n ? String(n) : "";
     });
   }
 
