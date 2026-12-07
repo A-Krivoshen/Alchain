@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alana — онлайн-показ</title>
+  <meta name="description" content="Онлайн-показ серёг. Напишите Алане в WhatsApp.">
+  <meta property="og:title" content="Alana — онлайн-показ">
+  <meta property="og:description" content="Пять пар серёг. Напишите Алане в WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://a-krivoshen.github.io/alana/">
+  <meta property="og:image" content="https://a-krivoshen.github.io/alana/photos/01-rings.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23070707'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23f4f1ea' stroke-width='1.5'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070707;
+      --ink: #f4f1ea;
+      --muted: #a39e96;
+      --line: #2a2a2a;
+      --wa: #1f8f4e;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+      line-height: 1.45;
+    }
+    a { color: inherit; }
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px 32px;
+      padding: 36px 0 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      margin: 0;
+      font-weight: 400;
+      font-size: clamp(40px, 7vw, 72px);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      line-height: 0.9;
+    }
+    .brand span {
+      display: block;
+      margin-top: 10px;
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.28em;
+      color: var(--muted);
+    }
+    .contact {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .contact p { margin: 0; color: var(--muted); font-size: 14px; }
+    .wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--wa);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 12px 18px;
+      font-size: 15px;
+      letter-spacing: 0.02em;
+    }
+    .wa:hover { filter: brightness(1.08); }
+    .phone {
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 15px;
+    }
+    .phone:hover { text-decoration: underline; }
+    main { padding: 28px 0 72px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+    @media (min-width: 800px) {
+      .grid { grid-template-columns: 1fr 1fr; gap: 28px 24px; }
+    }
+    figure { margin: 0; }
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #000;
+    }
+    figcaption {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 12px 2px 0;
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    figcaption h2 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+    figcaption a {
+      flex: none;
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    figcaption a:hover { color: var(--ink); }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 22px 0 40px;
+      color: var(--muted);
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 class="brand">Alana<span>онлайн-показ</span></h1>
+      <div class="contact">
+        <p>По этим парам отвечает Алана</p>
+        <a class="wa" href="https://wa.me/306940198738?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%BB%D0%B0%D0%BD%D0%B0.%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0.">Написать в WhatsApp</a>
+        <a class="phone" href="tel:+306940198738">+30 694 019 8738</a>
+      </div>
+    </header>
+    <main>
+      <div class="grid">
+        <figure>
+          <img src="photos/01-rings.jpg" width="1086" height="1448" alt="Пара серёг: кольца разного размера, боковые шарики и конус снизу">
+          <figcaption>
+            <h2>Кольца и шип</h2>
+            <a href="https://wa.me/306940198738?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%BB%D0%B0%D0%BD%D0%B0.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%B0%D1%80%D0%B0%20%C2%AB%D0%9A%D0%BE%D0%BB%D1%8C%D1%86%D0%B0%20%D0%B8%20%D1%88%D0%B8%D0%BF%C2%BB.">Спросить</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="photos/02-horns.jpg" width="1086" height="1448" alt="Пара серёг: рога-полумесяцы, кольца и длинная цепь с цилиндрами">
+          <figcaption>
+            <h2>Рога и цепь</h2>
+            <a href="https://wa.me/306940198738?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%BB%D0%B0%D0%BD%D0%B0.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%B0%D1%80%D0%B0%20%C2%AB%D0%A0%D0%BE%D0%B3%D0%B0%20%D0%B8%20%D1%86%D0%B5%D0%BF%D1%8C%C2%BB.">Спросить</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="photos/03-triple.jpg" width="1086" height="1448" alt="Пара серёг: три крупных кольца и конус снизу">
+          <figcaption>
+            <h2>Три кольца</h2>
+            <a href="https://wa.me/306940198738?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%BB%D0%B0%D0%BD%D0%B0.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%B0%D1%80%D0%B0%20%C2%AB%D0%A2%D1%80%D0%B8%20%D0%BA%D0%BE%D0%BB%D1%8C%D1%86%D0%B0%C2%BB.">Спросить</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="photos/04-weave.jpg" width="1086" height="1448" alt="Пара серёг: плотное плетение из колец и конус снизу">
+          <figcaption>
+            <h2>Плетение</h2>
+            <a href="https://wa.me/306940198738?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%BB%D0%B0%D0%BD%D0%B0.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%B0%D1%80%D0%B0%20%C2%AB%D0%9F%D0%BB%D0%B5%D1%82%D0%B5%D0%BD%D0%B8%D0%B5%C2%BB.">Спросить</a>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="photos/05-chains.jpg" width="1086" height="1448" alt="Пара серёг: верхнее кольцо, конус и две свисающие цепи">
+          <figcaption>
+            <h2>Шип и цепи</h2>
+            <a href="https://wa.me/306940198738?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%90%D0%BB%D0%B0%D0%BD%D0%B0.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%B0%D1%80%D0%B0%20%C2%AB%D0%A8%D0%B8%D0%BF%20%D0%B8%20%D1%86%D0%B5%D0%BF%D0%B8%C2%BB.">Спросить</a>
+          </figcaption>
+        </figure>
+      </div>
+    </main>
+    <footer>Фото без обрезки. Цена и наличие — в переписке с Аланой.</footer>
+  </div>
+</body>
+</html>
