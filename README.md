@@ -1,6 +1,6 @@
-# Alana
+# Alchain
 
-Статический онлайн-показ. Пять пар серёг и кнопка WhatsApp.
+Online gallery. Пять пар серёг и кнопка WhatsApp.
 
 Сайт: https://a-krivoshen.github.io/alana/
 
