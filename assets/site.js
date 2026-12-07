@@ -11,6 +11,10 @@
       skip: "К работам",
       empty: "В этой группе пока нет работ.",
       model: "Название модели",
+      size: "Размер",
+      material: "Материал",
+      steel: "Сталь",
+      description: "Описание",
       tagline: "Меньше шума.\nБольше присутствия.\nMoonlinked.",
       close: "Закрыть",
       prev: "Предыдущая",
@@ -38,6 +42,10 @@
       skip: "Skip to the pieces",
       empty: "Nothing in this group yet.",
       model: "Model name",
+      size: "Size",
+      material: "Material",
+      steel: "Steel",
+      description: "Description",
       tagline: "Less noise.\nMore presence.\nMoonlinked.",
       close: "Close",
       prev: "Previous",
@@ -104,8 +112,8 @@
       var name = titleOf(fig);
       fig.querySelector("h2").textContent = name;
       var note = fig.querySelector(".note");
-      if (note) note.textContent = fig.getAttribute("data-alt-" + lang) || name;
-      fig.querySelector("img").alt = fig.getAttribute("data-alt-" + lang) || name;
+      if (note) note.textContent = fig.getAttribute("data-desc-" + lang) || fig.getAttribute("data-alt-" + lang) || name;
+      fig.querySelector(".shot img").alt = fig.getAttribute("data-alt-" + lang) || name;
       fig.querySelector(".shot").setAttribute("aria-label", text("open") + name);
       fig.querySelector("figcaption a").href = wa(copy[lang].piece(name));
     });
@@ -178,7 +186,7 @@
     if (!items.length) return;
     index = (i + items.length) % items.length;
     var fig = items[index];
-    var picture = fig.querySelector("img");
+    var picture = fig.querySelector(".shot img");
     var name = titleOf(fig);
     img.src = picture.getAttribute("src");
     img.alt = picture.alt;
@@ -186,8 +194,8 @@
     count.textContent = pad(index + 1) + " / " + pad(items.length);
     ask.href = fig.querySelector("figcaption a").getAttribute("href");
     labelDots();
-    var next = items[(index + 1) % items.length].querySelector("img").getAttribute("src");
-    var prev = items[(index - 1 + items.length) % items.length].querySelector("img").getAttribute("src");
+    var next = items[(index + 1) % items.length].querySelector(".shot img").getAttribute("src");
+    var prev = items[(index - 1 + items.length) % items.length].querySelector(".shot img").getAttribute("src");
     var preloadNext = new Image();
     preloadNext.src = next;
     var preloadPrev = new Image();
