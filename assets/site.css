@@ -96,7 +96,69 @@ header {
 
 .phone:hover { text-decoration: underline; }
 
-main { padding: 28px 0 64px; }
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+  padding: 18px 0 0;
+}
+
+.filters,
+.langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.filters button,
+.langs button {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.filters button .n {
+  margin-left: 6px;
+  letter-spacing: 0;
+  color: #6f6a64;
+}
+
+.filters button[aria-pressed="true"],
+.langs button[aria-pressed="true"] {
+  color: var(--ink);
+  border-color: rgba(217, 211, 199, 0.7);
+}
+
+.filters button:hover,
+.langs button:hover { color: var(--ink); }
+
+.filters button:focus-visible,
+.langs button:focus-visible {
+  outline: 1px solid var(--metal);
+  outline-offset: 3px;
+}
+
+main { padding: 22px 0 64px; }
+
+.empty {
+  margin: 48px 0 24px;
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 22px;
+  letter-spacing: 0.03em;
+}
+
+.empty[hidden] { display: none; }
 
 .grid {
   display: grid;
@@ -105,6 +167,8 @@ main { padding: 28px 0 64px; }
 }
 
 figure { margin: 0; }
+
+figure[hidden] { display: none; }
 
 .shot {
   display: block;
@@ -139,6 +203,8 @@ figure { margin: 0; }
   opacity: 0;
   transition: opacity 160ms ease;
 }
+
+html[lang="en"] .shot::after { content: "Open"; }
 
 .shot:hover::after,
 .shot:focus-visible::after { opacity: 1; }

@@ -1,6 +1,6 @@
 # Alchain
 
-Online gallery. Пять пар серёг и кнопка WhatsApp.
+Online gallery. Пять пар серёг, фильтр по типу и переключатель RU / EN. Кнопка WhatsApp.
 
 Сайт: https://a-krivoshen.github.io/alana/
 
