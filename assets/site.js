@@ -7,7 +7,11 @@
       ask: "Спросить",
       askPiece: "Спросить об этом",
       footer: "Нажмите на фото, чтобы открыть крупно. Цена и наличие — в переписке с Аланой.",
+      local: "Язык и фильтр остаются только в этом браузере.",
+      skip: "К работам",
       empty: "В этой группе пока нет работ.",
+      model: "Название модели",
+      tagline: "Меньше шума.\nБольше присутствия.\nMoonlinked.",
       close: "Закрыть",
       prev: "Предыдущая",
       next: "Следующая",
@@ -30,7 +34,11 @@
       ask: "Ask",
       askPiece: "Ask about this",
       footer: "Tap a photo to open it large. Price and availability are in a message to Alana.",
+      local: "Language and filter stay in this browser only.",
+      skip: "Skip to the pieces",
       empty: "Nothing in this group yet.",
+      model: "Model name",
+      tagline: "Less noise.\nMore presence.\nMoonlinked.",
       close: "Close",
       prev: "Previous",
       next: "Next",
@@ -95,6 +103,8 @@
     figures.forEach(function (fig) {
       var name = titleOf(fig);
       fig.querySelector("h2").textContent = name;
+      var note = fig.querySelector(".note");
+      if (note) note.textContent = fig.getAttribute("data-alt-" + lang) || name;
       fig.querySelector("img").alt = fig.getAttribute("data-alt-" + lang) || name;
       fig.querySelector(".shot").setAttribute("aria-label", text("open") + name);
       fig.querySelector("figcaption a").href = wa(copy[lang].piece(name));
@@ -122,8 +132,14 @@
   }
 
   function applyFilter() {
+    var shown = 0;
     figures.forEach(function (fig) {
       fig.hidden = kind !== "all" && fig.getAttribute("data-kind") !== kind;
+      fig.classList.remove("offset");
+      if (!fig.hidden) {
+        if (shown % 2 === 1) fig.classList.add("offset");
+        shown += 1;
+      }
     });
     empty.hidden = visible().length > 0;
     filters.forEach(function (button) {
