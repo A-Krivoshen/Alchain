@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,14 +8,14 @@
     (function () {
       try {
         var lang = localStorage.getItem("alchain-lang");
-        if (lang !== "en" && lang !== "ru") lang = "ru";
+        if (lang !== "en" && lang !== "el") lang = "en";
         document.documentElement.lang = lang;
       } catch (e) {}
     })();
   </script>
-  <meta name="description" content="Alchain. Пять пар серёг из стали. Напишите Алане.">
+  <meta name="description" content="Alchain. Five pairs of steel earrings. Write to Alana.">
   <meta property="og:title" content="Alchain">
-  <meta property="og:description" content="Alchain. Пять пар серёг из стали. Напишите Алане.">
+  <meta property="og:description" content="Alchain. Five pairs of steel earrings. Write to Alana.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://a-krivoshen.github.io/Alchain/">
   <meta property="og:image" content="https://a-krivoshen.github.io/Alchain/photos/01-rings.jpg">
@@ -27,126 +27,126 @@
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <a class="skip" href="#gallery" data-i18n="skip">К работам</a>
+  <a class="skip" href="#gallery" data-i18n="skip">Skip to the pieces</a>
   <div class="wrap">
     <header class="mast">
       <nav class="filters" role="group" data-i18n-aria="filters">
-        <button type="button" data-filter="all" aria-pressed="true"><span data-i18n="all">Все</span><span class="n" data-n="all"></span></button>
-        <button type="button" data-filter="earrings" aria-pressed="false"><span data-i18n="earrings">Серьги</span><span class="n" data-n="earrings"></span></button>
-        <button type="button" data-filter="pendant" aria-pressed="false"><span data-i18n="pendant">Кулон</span><span class="n" data-n="pendant"></span></button>
-        <button type="button" data-filter="chain" aria-pressed="false"><span data-i18n="chain">Цепочка</span><span class="n" data-n="chain"></span></button>
+        <button type="button" data-filter="all" aria-pressed="true"><span data-i18n="all">All</span><span class="n" data-n="all"></span></button>
+        <button type="button" data-filter="earrings" aria-pressed="false"><span data-i18n="earrings">Earrings</span><span class="n" data-n="earrings"></span></button>
+        <button type="button" data-filter="pendant" aria-pressed="false"><span data-i18n="pendant">Pendant</span><span class="n" data-n="pendant"></span></button>
+        <button type="button" data-filter="chain" aria-pressed="false"><span data-i18n="chain">Chain</span><span class="n" data-n="chain"></span></button>
       </nav>
       <a class="brand" href="#gallery">Alchain<span>Jewellery</span></a>
       <div class="tools">
         <div class="langs" role="group" data-i18n-aria="language">
-          <button type="button" data-lang="ru" aria-pressed="true">RU</button>
-          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="el" aria-pressed="false">EL</button>
         </div>
-        <a class="wa" id="wa-main" data-i18n="wa" href="https://wa.me/306940198738">Написать</a>
+        <a class="wa" id="wa-main" data-i18n="wa" href="https://wa.me/306940198738">Write</a>
       </div>
     </header>
     <section class="intro">
-      <h1 class="hero" data-i18n="tagline">Меньше шума.
-Больше присутствия.
+      <h1 class="hero" data-i18n="tagline">Less noise.
+More presence.
 Moonlinked.</h1>
-      <p class="lede" data-i18n="lede">Пять пар из стали. Цена и наличие у Аланы.</p>
+      <p class="lede" data-i18n="lede">Five pairs in steel. Price and availability from Alana.</p>
     </section>
     <main id="gallery">
-      <p class="empty" data-i18n="empty" hidden>В этой группе пока нет работ.</p>
+      <p class="empty" data-i18n="empty" hidden>Nothing in this group yet.</p>
       <div class="grid">
-        <figure data-kind="earrings" data-title-ru="Кольца и шип" data-title-en="Rings and spike" data-alt-ru="Пара серёг: кольца разного размера, боковые шарики и конус снизу" data-alt-en="A pair of earrings: rings of different sizes, side beads and a cone below" data-desc-ru="Кольца разного размера и острый шип снизу." data-desc-en="Rings of different sizes, with a sharp spike below.">
+        <figure data-kind="earrings" data-title-en="Rings and spike" data-title-el="Κρίκοι και ακίδα" data-alt-en="A pair of earrings: rings of different sizes, side beads and a cone below" data-alt-el="Ζευγάρι σκουλαρικιών: κρίκοι διαφορετικού μεγέθους, χάντρες στο πλάι και κώνος από κάτω" data-desc-en="Rings of different sizes, with a sharp spike below." data-desc-el="Κρίκοι διαφορετικού μεγέθους και μυτερή ακίδα από κάτω.">
           <button class="shot" type="button">
-            <img src="photos/01-rings.jpg" width="1086" height="1448" alt="Пара серёг: кольца разного размера, боковые шарики и конус снизу">
+            <img src="photos/01-rings.jpg" width="1086" height="1448" alt="A pair of earrings: rings of different sizes, side beads and a cone below">
           </button>
           <figcaption>
-            <p class="label" data-i18n="model">Модель</p>
-            <h2>Кольца и шип</h2>
-            <p class="note">Кольца разного размера и острый шип снизу.</p>
+            <p class="label" data-i18n="model">Model</p>
+            <h2>Rings and spike</h2>
+            <p class="note">Rings of different sizes, with a sharp spike below.</p>
             <div class="facts">
-              <p><span data-i18n="size">Размер</span><strong>L / W</strong></p>
-              <p><span data-i18n="material">Материал</span><strong data-i18n="steel">Сталь</strong></p>
+              <p><span data-i18n="size">Size</span><strong>L / W</strong></p>
+              <p><span data-i18n="material">Material</span><strong data-i18n="steel">Steel</strong></p>
             </div>
-            <a data-i18n="ask" href="https://wa.me/306940198738">Спросить</a>
+            <a data-i18n="ask" href="https://wa.me/306940198738">Ask</a>
           </figcaption>
         </figure>
-        <figure data-kind="earrings" data-title-ru="Рога и цепь" data-title-en="Horns and chain" data-alt-ru="Пара серёг: рога-полумесяцы, кольца и длинная цепь с цилиндрами" data-alt-en="A pair of earrings: crescent horns, rings and a long chain with cylinders" data-desc-ru="Рога-полумесяцы над кольцами и длинная цепь." data-desc-en="Crescent horns over the rings, and a long chain.">
+        <figure data-kind="earrings" data-title-en="Horns and chain" data-title-el="Κέρατα και αλυσίδα" data-alt-en="A pair of earrings: crescent horns, rings and a long chain with cylinders" data-alt-el="Ζευγάρι σκουλαρικιών: κέρατα-ημισέληνοι, κρίκοι και μακριά αλυσίδα με κυλίνδρους" data-desc-en="Crescent horns over the rings, and a long chain." data-desc-el="Κέρατα-ημισέληνοι πάνω από τους κρίκους και μακριά αλυσίδα.">
           <button class="shot" type="button">
-            <img src="photos/02-horns.jpg" width="1086" height="1448" alt="Пара серёг: рога-полумесяцы, кольца и длинная цепь с цилиндрами">
+            <img src="photos/02-horns.jpg" width="1086" height="1448" alt="A pair of earrings: crescent horns, rings and a long chain with cylinders">
           </button>
           <figcaption>
-            <p class="label" data-i18n="model">Модель</p>
-            <h2>Рога и цепь</h2>
-            <p class="note">Рога-полумесяцы над кольцами и длинная цепь.</p>
+            <p class="label" data-i18n="model">Model</p>
+            <h2>Horns and chain</h2>
+            <p class="note">Crescent horns over the rings, and a long chain.</p>
             <div class="facts">
-              <p><span data-i18n="size">Размер</span><strong>L / W</strong></p>
-              <p><span data-i18n="material">Материал</span><strong data-i18n="steel">Сталь</strong></p>
+              <p><span data-i18n="size">Size</span><strong>L / W</strong></p>
+              <p><span data-i18n="material">Material</span><strong data-i18n="steel">Steel</strong></p>
             </div>
-            <a data-i18n="ask" href="https://wa.me/306940198738">Спросить</a>
+            <a data-i18n="ask" href="https://wa.me/306940198738">Ask</a>
           </figcaption>
         </figure>
-        <figure data-kind="earrings" data-title-ru="Три кольца" data-title-en="Three rings" data-alt-ru="Пара серёг: три крупных кольца и конус снизу" data-alt-en="A pair of earrings: three large rings and a cone below" data-desc-ru="Три кольца в одну линию и конус снизу." data-desc-en="Three rings in a vertical line, finished with a cone.">
+        <figure data-kind="earrings" data-title-en="Three rings" data-title-el="Τρεις κρίκοι" data-alt-en="A pair of earrings: three large rings and a cone below" data-alt-el="Ζευγάρι σκουλαρικιών: τρεις μεγάλοι κρίκοι και κώνος από κάτω" data-desc-en="Three rings in a vertical line, finished with a cone." data-desc-el="Τρεις κρίκοι σε μία γραμμή και κώνος από κάτω.">
           <button class="shot" type="button">
-            <img src="photos/03-triple.jpg" width="1086" height="1448" alt="Пара серёг: три крупных кольца и конус снизу">
+            <img src="photos/03-triple.jpg" width="1086" height="1448" alt="A pair of earrings: three large rings and a cone below">
           </button>
           <figcaption>
-            <p class="label" data-i18n="model">Модель</p>
-            <h2>Три кольца</h2>
-            <p class="note">Три кольца в одну линию и конус снизу.</p>
+            <p class="label" data-i18n="model">Model</p>
+            <h2>Three rings</h2>
+            <p class="note">Three rings in a vertical line, finished with a cone.</p>
             <div class="facts">
-              <p><span data-i18n="size">Размер</span><strong>L / W</strong></p>
-              <p><span data-i18n="material">Материал</span><strong data-i18n="steel">Сталь</strong></p>
+              <p><span data-i18n="size">Size</span><strong>L / W</strong></p>
+              <p><span data-i18n="material">Material</span><strong data-i18n="steel">Steel</strong></p>
             </div>
-            <a data-i18n="ask" href="https://wa.me/306940198738">Спросить</a>
+            <a data-i18n="ask" href="https://wa.me/306940198738">Ask</a>
           </figcaption>
         </figure>
-        <figure data-kind="earrings" data-title-ru="Плетение" data-title-en="Weave" data-alt-ru="Пара серёг: плотное плетение из колец и конус снизу" data-alt-en="A pair of earrings: a dense weave of rings and a cone below" data-desc-ru="Плотное плетение колец и острый конус снизу." data-desc-en="A dense weave of rings, closed by a sharp cone.">
+        <figure data-kind="earrings" data-title-en="Weave" data-title-el="Πλέξη" data-alt-en="A pair of earrings: a dense weave of rings and a cone below" data-alt-el="Ζευγάρι σκουλαρικιών: πυκνή πλέξη κρίκων και κώνος από κάτω" data-desc-en="A dense weave of rings, closed by a sharp cone." data-desc-el="Πυκνή πλέξη κρίκων και μυτερός κώνος από κάτω.">
           <button class="shot" type="button">
-            <img src="photos/04-weave.jpg" width="1086" height="1448" alt="Пара серёг: плотное плетение из колец и конус снизу">
+            <img src="photos/04-weave.jpg" width="1086" height="1448" alt="A pair of earrings: a dense weave of rings and a cone below">
           </button>
           <figcaption>
-            <p class="label" data-i18n="model">Модель</p>
-            <h2>Плетение</h2>
-            <p class="note">Плотное плетение колец и острый конус снизу.</p>
+            <p class="label" data-i18n="model">Model</p>
+            <h2>Weave</h2>
+            <p class="note">A dense weave of rings, closed by a sharp cone.</p>
             <div class="facts">
-              <p><span data-i18n="size">Размер</span><strong>L / W</strong></p>
-              <p><span data-i18n="material">Материал</span><strong data-i18n="steel">Сталь</strong></p>
+              <p><span data-i18n="size">Size</span><strong>L / W</strong></p>
+              <p><span data-i18n="material">Material</span><strong data-i18n="steel">Steel</strong></p>
             </div>
-            <a data-i18n="ask" href="https://wa.me/306940198738">Спросить</a>
+            <a data-i18n="ask" href="https://wa.me/306940198738">Ask</a>
           </figcaption>
         </figure>
-        <figure data-kind="earrings" data-title-ru="Шип и цепи" data-title-en="Spike and chains" data-alt-ru="Пара серёг: верхнее кольцо, конус и две свисающие цепи" data-alt-en="A pair of earrings: a top ring, a cone and two hanging chains" data-desc-ru="Верхнее кольцо, шип по центру и две свисающие цепи." data-desc-en="A top ring, a central spike and two hanging chains.">
+        <figure data-kind="earrings" data-title-en="Spike and chains" data-title-el="Ακίδα και αλυσίδες" data-alt-en="A pair of earrings: a top ring, a cone and two hanging chains" data-alt-el="Ζευγάρι σκουλαρικιών: πάνω κρίκος, κώνος και δύο κρεμαστές αλυσίδες" data-desc-en="A top ring, a central spike and two hanging chains." data-desc-el="Πάνω κρίκος, ακίδα στο κέντρο και δύο κρεμαστές αλυσίδες.">
           <button class="shot" type="button">
-            <img src="photos/05-chains.jpg" width="1086" height="1448" alt="Пара серёг: верхнее кольцо, конус и две свисающие цепи">
+            <img src="photos/05-chains.jpg" width="1086" height="1448" alt="A pair of earrings: a top ring, a cone and two hanging chains">
           </button>
           <figcaption>
-            <p class="label" data-i18n="model">Модель</p>
-            <h2>Шип и цепи</h2>
-            <p class="note">Верхнее кольцо, шип по центру и две свисающие цепи.</p>
+            <p class="label" data-i18n="model">Model</p>
+            <h2>Spike and chains</h2>
+            <p class="note">A top ring, a central spike and two hanging chains.</p>
             <div class="facts">
-              <p><span data-i18n="size">Размер</span><strong>L / W</strong></p>
-              <p><span data-i18n="material">Материал</span><strong data-i18n="steel">Сталь</strong></p>
+              <p><span data-i18n="size">Size</span><strong>L / W</strong></p>
+              <p><span data-i18n="material">Material</span><strong data-i18n="steel">Steel</strong></p>
             </div>
-            <a data-i18n="ask" href="https://wa.me/306940198738">Спросить</a>
+            <a data-i18n="ask" href="https://wa.me/306940198738">Ask</a>
           </figcaption>
         </figure>
       </div>
     </main>
     <footer>
-      <p data-i18n="contact">По этим работам отвечает Алана</p>
+      <p data-i18n="contact">Alana answers about these pieces</p>
       <p><a class="phone" href="tel:+306940198738">+30 694 019 8738</a></p>
-      <p><span data-i18n="footer">Нажмите на фото, чтобы открыть крупно.</span></p>
-      <p data-i18n="local">Язык и фильтр остаются только в этом браузере.</p>
+      <p><span data-i18n="footer">Tap a photo to open it large.</span></p>
+      <p data-i18n="local">Language and filter stay in this browser only.</p>
     </footer>
   </div>
 
   <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lb-title">
-    <button class="lb-close" type="button" aria-label="Закрыть">
+    <button class="lb-close" type="button" aria-label="Close">
       <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.2"/></svg>
     </button>
-    <button class="lb-nav lb-prev" type="button" aria-label="Предыдущая">
+    <button class="lb-nav lb-prev" type="button" aria-label="Previous">
       <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
     </button>
-    <button class="lb-nav lb-next" type="button" aria-label="Следующая">
+    <button class="lb-nav lb-next" type="button" aria-label="Next">
       <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
     </button>
     <div class="lb-stage">
@@ -155,9 +155,9 @@ Moonlinked.</h1>
     <div class="lb-bar">
       <div class="lb-meta">
         <p class="lb-count" id="lb-count">01 / 05</p>
-        <h2 id="lb-title">Кольца и шип</h2>
+        <h2 id="lb-title">Rings and spike</h2>
       </div>
-      <a class="wa" id="lb-ask" href="https://wa.me/306940198738">Об этой паре</a>
+      <a class="wa" id="lb-ask" href="https://wa.me/306940198738">This pair</a>
       <ul class="lb-dots" id="lb-dots"></ul>
     </div>
   </div>

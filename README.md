@@ -1,6 +1,6 @@
 # Alchain
 
-Online gallery. Пять пар серёг, фильтр по типу и переключатель RU / EN. Кнопка WhatsApp.
+Online gallery. Five pairs of earrings, a type filter, and an EN / EL switch. WhatsApp button.
 
 Сайт: https://a-krivoshen.github.io/Alchain/
 

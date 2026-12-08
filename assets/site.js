@@ -1,36 +1,36 @@
 (function () {
   var PHONE = "306940198738";
   var copy = {
-    ru: {
-      contact: "По этим работам отвечает Алана",
-      lede: "Пять пар из стали. Цена и наличие у Аланы.",
-      wa: "Написать",
-      ask: "Спросить",
-      askPiece: "Об этой паре",
-      footer: "Нажмите на фото, чтобы открыть крупно.",
-      local: "Язык и фильтр остаются только в этом браузере.",
-      skip: "К работам",
-      empty: "В этой группе пока нет работ.",
-      model: "Модель",
-      size: "Размер",
-      material: "Материал",
-      steel: "Сталь",
-      description: "Описание",
-      tagline: "Меньше шума.\nБольше присутствия.\nMoonlinked.",
-      close: "Закрыть",
-      prev: "Предыдущая",
-      next: "Следующая",
-      open: "Открыть крупно: ",
-      frame: "Кадр ",
-      filters: "Тип украшения",
-      language: "Язык",
-      all: "Все",
-      earrings: "Серьги",
-      pendant: "Кулон",
-      chain: "Цепочка",
-      intro: "Здравствуйте, Алана. Пишу из Alchain online gallery.",
+    el: {
+      contact: "Η Αλάνα απαντά για αυτά τα κομμάτια",
+      lede: "Πέντε ζευγάρια από ατσάλι. Τιμή και διαθεσιμότητα από την Αλάνα.",
+      wa: "Γράψτε",
+      ask: "Ρωτήστε",
+      askPiece: "Αυτό το ζευγάρι",
+      footer: "Πατήστε τη φωτογραφία για να τη δείτε μεγάλη.",
+      local: "Η γλώσσα και το φίλτρο μένουν μόνο σε αυτόν τον browser.",
+      skip: "Στα κομμάτια",
+      empty: "Σε αυτή την ομάδα δεν υπάρχουν ακόμα κομμάτια.",
+      model: "Μοντέλο",
+      size: "Μέγεθος",
+      material: "Υλικό",
+      steel: "Ατσάλι",
+      description: "Περιγραφή",
+      tagline: "Λιγότερος θόρυβος.\nΠερισσότερη παρουσία.\nMoonlinked.",
+      close: "Κλείσιμο",
+      prev: "Προηγούμενο",
+      next: "Επόμενο",
+      open: "Άνοιγμα μεγάλο: ",
+      frame: "Καρέ ",
+      filters: "Τύπος κοσμήματος",
+      language: "Γλώσσα",
+      all: "Όλα",
+      earrings: "Σκουλαρίκια",
+      pendant: "Μενταγιόν",
+      chain: "Αλυσίδα",
+      intro: "Γεια σας, Αλάνα. Γράφω από το Alchain online gallery.",
       piece: function (title) {
-        return "Здравствуйте, Алана. Интересует «" + title + "» из Alchain online gallery.";
+        return "Γεια σας, Αλάνα. Με ενδιαφέρει το «" + title + "» από το Alchain online gallery.";
       }
     },
     en: {
@@ -78,7 +78,7 @@
   var ask = document.getElementById("lb-ask");
   var dots = document.getElementById("lb-dots");
   var closeBtn = lb.querySelector(".lb-close");
-  var lang = document.documentElement.lang === "en" ? "en" : "ru";
+  var lang = document.documentElement.lang === "el" ? "el" : "en";
   var kind = localStorage.getItem("alchain-kind") || "all";
   if (["all", "earrings", "pendant", "chain"].indexOf(kind) === -1) kind = "all";
   var index = 0;
