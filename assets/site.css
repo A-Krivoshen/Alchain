@@ -373,6 +373,7 @@ figcaption a:hover {
 .wa:focus-visible,
 .phone:focus-visible,
 figcaption a:focus-visible,
+.credit a:focus-visible,
 .brand:focus-visible,
 .back:focus-visible,
 .skip:focus {
@@ -389,6 +390,25 @@ footer {
 }
 
 footer p { margin: 0 0 8px; }
+
+footer .credit,
+.missing .credit {
+  margin: 28px 0 0;
+  color: var(--faint);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.credit a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.credit a:hover {
+  color: var(--metal);
+  border-bottom-color: var(--metal);
+}
 
 .phone {
   color: var(--ink);
